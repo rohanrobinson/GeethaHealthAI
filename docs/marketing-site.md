@@ -79,7 +79,7 @@ keep the not-a-medical-device disclaimer in the footer.
 ## Call to action
 
 The app is not on the App Store yet, so the page shows a non-clickable
-"Coming this Winter" badge. A button that goes nowhere is worse than an honest
+"Waiting in Apple's lobby" badge. A button that goes nowhere is worse than an honest
 status label.
 
 All three placements (header, hero, closing band) render from
