@@ -62,10 +62,10 @@ final class MarketingScreenshotTests: XCTestCase {
         let firstName = app.textFields["First name"]
         guard firstName.waitForExistence(timeout: 10) else { return }
         firstName.tap()
-        firstName.typeText("Geetha")
+        firstName.typeText("Jane")
         let lastName = app.textFields["Last name"]
         lastName.tap()
-        lastName.typeText("Gowda")
+        lastName.typeText("Doe")
         app.buttons["Get started"].tap()
         XCTAssertTrue(app.navigationBars["Records"].waitForExistence(timeout: 10),
                       "Did not reach Records after onboarding")
